@@ -7,7 +7,7 @@ import { formatPersonName } from "../../lib/format";
 import { LACE10_ASSETS } from "../../lib/laceAssets";
 import type { Metadata } from "next";
 
-export const revalidate = 0;
+export const revalidate = 300;
 
 type Props = {
   params: Promise<{ name?: string[] }>;
