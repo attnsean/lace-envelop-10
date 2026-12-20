@@ -18,6 +18,8 @@ interface TimelineSectionProps {
   loveStoryItems?: StoryEvent[] | null;
   groomName?: string;
   brideName?: string;
+  groomFull?: string;
+  brideFull?: string;
 }
 
 const DEFAULT_STORIES: StoryEvent[] = [
